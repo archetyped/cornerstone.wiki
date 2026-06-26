@@ -9,6 +9,7 @@ WordPress Cornerstone plugin < 7.8.9 - Broken Access Control vulnerability [Lear
 WordPress Cornerstone plugin < 7.8.8 - SQL Injection vulnerability [Learn more](https://patchstack.com/database/vulnerability/cornerstone/wordpress-cornerstone-plugin-7-8-8-sql-injection-vulnerability?_a_id=350)
 
 WordPress Cornerstone plugin < 7.8.8 - Arbitrary Code Execution vulnerability [Learn more](https://patchstack.com/database/vulnerability/cornerstone/wordpress-cornerstone-plugin-7-8-8-arbitrary-code-execution-vulnerability?_a_id=350)
+
 WordPress Cornerstone plugin <= 7.7.3 - Cross Site Scripting (XSS) vulnerability [Learn more](https://patchstack.com/database/vulnerability/cornerstone/wordpress-cornerstone-plugin-7-7-3-cross-site-scripting-xss-vulnerability?_a_id=350)
 
 How do I gain access to the latest secure version?
